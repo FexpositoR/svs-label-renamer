@@ -123,7 +123,7 @@ Although designed for `.svs`, the script can be easily adapted for other formats
 
 ## Author
 
-Fran — Yale University, Cancer Biology & Genomics
+Francisco Expósito — Yale University, Yale Cancer Center
 
 ---
 
