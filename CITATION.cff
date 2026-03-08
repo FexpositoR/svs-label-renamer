@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "svs-label-renamer: A command-line tool to view and rename Aperio .svs whole-slide images by their embedded label"
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: "Exposito Rincon"
+    given-names: "Francisco"
+    affiliation: "Yale University School of Medicine"
+repository-code: "https://github.com/FexpositoR/svs-label-renamer"
+url: "https://github.com/FexpositoR/svs-label-renamer"
+license: MIT
+version: "1.0.0"
+date-released: "2026-03-07"
+keywords:
+  - whole-slide imaging
+  - digital pathology
+  - SVS
+  - OpenSlide
+  - histology
+  - slide renaming
+abstract: "A lightweight command-line tool for viewing the embedded label images in Aperio .svs whole-slide image files and renaming them interactively, without requiring QuPath or ImageScope."

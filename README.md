@@ -1,6 +1,6 @@
 # svs-label-renamer
 
-A lightweight command-line tool for viewing the embedded label images in Aperio `.svs` whole-slide image files and renaming them interactively — without opening QuPath or ImageScope.
+A command-line tool to view embedded label images in Aperio `.svs` whole-slide files and rename them interactively — without opening QuPath or ImageScope.
 
 Built for pathology and cancer biology labs that need a fast, simple way to batch-rename scanned slides based on their physical labels.
 
@@ -42,7 +42,7 @@ Download the binaries from https://openslide.org/download/ and add them to your 
 ### 2. Clone this repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/svs-label-renamer.git
+git clone https://github.com/FexpositoR/svs-label-renamer.git
 cd svs-label-renamer
 ```
 
@@ -121,9 +121,22 @@ Although designed for `.svs`, the script can be easily adapted for other formats
 
 ---
 
+## Citation
+
+If you use this tool in your research, please cite it as:
+
+```
+Exposito Rincon, F. (2026). svs-label-renamer: A command-line tool to view and
+rename Aperio .svs whole-slide images by their embedded label.
+Yale University School of Medicine.
+GitHub: https://github.com/FexpositoR/svs-label-renamer
+```
+
+---
+
 ## Author
 
-Francisco Expósito — Yale University, Yale Cancer Center
+Francisco Exposito Rincon — Yale University School of Medicine
 
 ---
 
